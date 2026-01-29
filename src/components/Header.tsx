@@ -13,7 +13,7 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const navItems = ['Home', 'About', 'Education', 'Experience', 'Skills', 'Projects', 'Contact'];
+  const navItems = ['Home', 'About', 'Services', 'Contact'];
 
   const scrollToSection = (item: string) => {
     const element = document.getElementById(item.toLowerCase());
@@ -28,7 +28,7 @@ const Header = () => {
       <nav className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex justify-between items-center">
           <div className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-            Arpit Singh
+          Innovate Bank
           </div>
           
           {/* Desktop Navigation */}

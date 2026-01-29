@@ -18,11 +18,11 @@ function App() {
       <Header />
       <Hero />
       <About />
-      <Education />
-      <Experience />
+      {/* <Education /> */}
+      {/* <Experience /> */}
       <Certifications />
-      <Skills />
-      <DSASkills />
+      {/* <Skills />
+      <DSASkills /> */}
       <Projects />
       <Contact />
       <ContactCorner />

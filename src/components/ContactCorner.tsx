@@ -5,33 +5,23 @@ const ContactCorner = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const socialLinks = [
-    {
-      icon: Github,
-      href: 'https://github.com/Arpit-nx',
-      label: 'GitHub',
-      color: 'hover:text-gray-300'
-    },
-    {
-      icon: Instagram,
-      href: 'https://instagram.com/_arpit_singh_007',
-      label: 'Instagram',
-      color: 'hover:text-pink-400'
-    },
+    
+    
     {
       icon: Linkedin,
-      href: 'https://linkedin.com/in/arpit-singh-67343023a/',
+      href: 'https://linkedin.com',
       label: 'LinkedIn',
       color: 'hover:text-blue-400'
     },
     {
       icon: Mail,
-      href: 'mailto:asr827013@gmail.com',
+      href: '',
       label: 'Email',
       color: 'hover:text-red-400'
     },
     {
       icon: Twitter,
-      href: 'https://X.com/ArpitSingh008',
+      href: 'https://X.com',
       label: 'Twitter',
       color: 'hover:text-sky-400'
     }

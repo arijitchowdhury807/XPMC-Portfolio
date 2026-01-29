@@ -44,10 +44,10 @@ const Contact = () => {
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Get In <span className="text-blue-400">Touch</span>
+           <span className="text-blue-400">Contact Us</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-            Let's discuss your next project or just say hello
+            Be the next member of our family.
           </p>
         </div>
 
@@ -63,7 +63,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-gray-300">Email</p>
-                    <p className="text-white">asr827013@gmail.com</p>
+                    <p className="text-white">innovatebank@gmail.com</p>
                   </div>
                 </div>
                 
@@ -89,14 +89,7 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-2xl p-6 backdrop-blur-sm border border-gray-700/50">
-              <h4 className="text-xl font-bold mb-4">Let's Work Together</h4>
-              <p className="text-gray-300 leading-relaxed">
-                I'm always interested in new opportunities and exciting projects. 
-                Whether you have a question, want to collaborate, or just want to say hi, 
-                feel free to reach out!
-              </p>
-            </div>
+            
           </div>
 
           {/* Contact Form */}
@@ -145,7 +138,7 @@ const Contact = () => {
                 required
                 rows={6}
                 className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 text-white placeholder-gray-400 resize-none"
-                placeholder="Tell me about your project or just say hello..."
+                placeholder="Your message"
               />
             </div>
 

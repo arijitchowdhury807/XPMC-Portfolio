@@ -1,6 +1,6 @@
 // import React from 'react';
 import { ChevronDown } from 'lucide-react';
-import myImage from '../assets/image.png';
+import myImage from '../assets/LOGO.jpeg';
 
 const Hero = () => {
   const scrollToAbout = () => {
@@ -37,20 +37,18 @@ const Hero = () => {
           </div>
           {/* Text Content */}
           <div className="order-1 md:order-2 space-y-6 text-left md:text-left">
-            <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-              Hi, I'm Arpit Singh
-              <span className="bg-gradient-to-r from-blue-400 via-purple-500 to-teal-400 bg-clip-text text-transparent">
-                Arpit Singh
-              </span>
+            <h1 className="text-4xl md:text-6xl font-bold leading-tight bg-gradient-to-r from-blue-400 via-purple-500 to-teal-400 bg-clip-text text-transparent">
+              Get Started
+              
             </h1>
             
             <p className="text-xl md:text-2xl text-gray-300">
-              Full Stack Developer & Software Engineer passionate about creating innovative digital solutions
+              Welcome to InnovateBank — banking designed to be simple, secure, and customer-first.
+              Get started in minutes by exploring our services, applying online, and tracking your progress seamlessly from start to finish. 
             </p>
             
             <p className="text-lg text-gray-400">
-              I specialize in modern web technologies and love building applications that make a difference. 
-              Welcome to my digital portfolio where creativity meets functionality.
+              Whether you’re opening an account or applying for a loan, we guide you at every step with clarity and transparency.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
@@ -58,13 +56,13 @@ const Hero = () => {
                 onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
                 className="px-8 py-3 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full hover:from-blue-600 hover:to-purple-700 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
               >
-                View My Work
+                View Our Services
               </button>
               <button
                 onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
                 className="px-8 py-3 border-2 border-blue-400 rounded-full hover:bg-blue-400 hover:text-gray-900 transition-all duration-300 transform hover:scale-105"
               >
-                Get In Touch
+                Contact Us
               </button>
             </div>
           </div>

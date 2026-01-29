@@ -1,59 +1,54 @@
 import React from 'react';
 import { ExternalLink, Github, Code2 } from 'lucide-react';
-import aiTutor from '../assets/AI-Tutor.png';
-import psycMate from '../assets/Psyc_mate.png';
-import zola from '../assets/zola.png';
-import luxeCereus from '../assets/Luxe-cereus.png';
-import virtualLab from '../assets/V-lab.png';
-import movieRecommender from '../assets/movie_recommender.png';
+import Loan from '../assets/Loan.jpeg';
+import UPI from '../assets/UPI.jpeg';
+import FD from '../assets/FD.jpeg';
+import NetBank from '../assets/NetBank.jpeg';
+import Ewallet from '../assets/e-Wallet.jpeg';
+import CreditScore from '../assets/CreditScore.jpeg';
 
 const Projects = () => {
   const projects = [
     {
-      title: 'AI Tutor',
-      description: 'An intelligent tutoring system powered by AI that provides personalized learning experiences. Features adaptive questioning, progress tracking, and interactive learning modules.',
-      image: aiTutor, 
-      tech: ['Python', 'Gemini', 'React', 'FastAPI', 'MongoDB'],
-      github: 'https://github.com/Arpit-nx/AI-Tutor',
-      live: '#'
+      title: "Apply for Loan",
+      description: 'Turn your dreams into reality with our flexible and affordable loan solutions. Quick approval and competitive interest rates.',
+      image: Loan, 
+      // tech: ['Python', 'Gemini', 'React', 'FastAPI', 'MongoDB'],
+      
     },
     {
-      title: 'Psyc-mate',
-      description: 'A mental health companion app that provides psychological support, mood tracking, and connects users with mental health resources and professionals.',
-      image: psycMate, 
-      tech: ['React', 'Flask', 'MongoDB', 'Socket.io', 'ML'],
-      github: 'https://github.com/Arpit-nx/Psyc_mate',
-      live: '#'
+      title: 'UPI Services',
+      description: 'Unified Payments Interface for modern banking. Send money using just your mobile number, fast and secure.',
+      image: UPI, 
+      // tech: ['React', 'Flask', 'MongoDB', 'Socket.io', 'ML'],
+      
     },
     {
-      title: 'Zola',
-      description: 'An AI chatbot with enbedded ML nodel having advanced features including AI-powered responsiveness, accurate response with file support system(Helping user with files).',
-      image: zola,
-      tech: ['Next.js', 'TypeScript', 'Gemini', 'Shadcn', 'OpenAI'],
-      github: 'https://github.com/Arpit-nx/ZOLA',
-      live: 'https://askzola.vercel.app'
+      title: 'FD/RD Services',
+      description: 'Grow your savings with guaranteed returns. Flexible tenures and competitive interest rates for secure wealth building.',
+      image: FD,
+      // tech: ['Next.js', 'TypeScript', 'Gemini', 'Shadcn', 'OpenAI'],
+     
     },
     {
-      title: 'Luxe Cereus',
-      description: 'A luxury Candle brand website with elegant design, product showcase, and premium user experience. Features include virtual try-on and personalized recommendations.',
-      image: luxeCereus,
-      tech: ['HTML', 'Django', 'CSS', 'Javascript', 'sqlite.db'],
-      github: 'https://github.com/Arpit-nx/Luxe-Cereus',
-      live: '#'
+      title: 'Bank Transfer',
+      description: 'Send money instantly to any account. Minimal fees, maximum security for domestic and international transfers.',
+      image: NetBank,
+      // tech: ['HTML', 'Django', 'CSS', 'Javascript', 'sqlite.db'],
+      
     },
     {
-      title: 'Virtual Lab',
-      description: 'An interactive virtual laboratory platform for conducting scientific experiments online. Includes physics, chemistry, and biology simulation modules.',
-      image: virtualLab,
-      tech: ['React', 'WebGL', 'Three.js', 'Javascript', 'Flask'],
-      github: 'https://github.com/Arpit-nx/Virtual_Lab',
-      live: '#'
+      title: 'E-Wallet',
+      description: 'Secure digital wallet for your smartphone. Store funds, make instant payments with encryption and fraud protection.',
+      image: Ewallet,
+      // tech: ['React', 'WebGL', 'Three.js', 'Javascript', 'Flask'],
+      
     },
     {
-      title: 'Movie Recommender',
-      description: 'An intelligent movie recommendation system using machine learning algorithms. Analyzes user preferences and viewing history to suggest personalized content.',
-      image: movieRecommender,
-      tech: ['Python', 'Scikit-learn', 'Flask', 'React', 'MongoDB'],
+      title: 'Credit Score',
+      description: 'Track your credit score in real-time. Understand factors that influence your creditworthiness and improve your profile.',
+      image: CreditScore,
+      // tech: ['Python', 'Scikit-learn', 'Flask', 'React', 'MongoDB'],
       github: 'https://github.com/Arpit-nx/Project_Movie_Recommender',
       live: '#'
     }
@@ -64,10 +59,10 @@ const Projects = () => {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Featured <span className="text-teal-400">Projects</span>
+            Featured <span className="text-teal-400">Our Services</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-            A showcase of my recent work and personal projects
+            Comprehensive banking solutions designed to simplify your financial life, enhance security, and provide convenient access to banking whenever and wherever you need it.
           </p>
         </div>
 
@@ -100,26 +95,16 @@ const Projects = () => {
                   {project.description}
                 </p>
                 
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {project.tech.map((tech, techIndex) => (
-                    <span
-                      key={techIndex}
-                      className="px-3 py-1 bg-teal-500/20 text-teal-300 rounded-full text-sm border border-teal-500/30"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
+               
                 
-                <div className="flex gap-4">
+                {/* <div className="flex gap-4">
                   <a
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 px-4 py-2 bg-gray-700 hover:bg-gray-600 rounded-lg transition-colors duration-300"
                   >
-                    <Github size={16} />
-                    Code
+                    
                   </a>
                   <a
                     href={project.live}
@@ -127,26 +112,15 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 px-4 py-2 bg-teal-600 hover:bg-teal-700 rounded-lg transition-colors duration-300"
                   >
-                    <ExternalLink size={16} />
-                    Live Demo
+                    
                   </a>
-                </div>
+                </div> */}
               </div>
             </div>
           ))}
         </div>
 
-        <div className="text-center mt-12">
-          <a
-            href="https://github.com/Arpit-nx"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-teal-500 to-blue-600 rounded-full hover:from-teal-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105"
-          >
-            <Github size={20} />
-            View All Projects
-          </a>
-        </div>
+        
       </div>
     </section>
   );
